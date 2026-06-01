@@ -1,7 +1,7 @@
 # References
 
-![Repository language](https://img.shields.io/badge/Language-en--US-0F52BA)
-[![License: MIT](https://img.shields.io/badge/License-MIT-white.svg)](https://github.com/rodolfo-brandao/references/blob/main/LICENSE)
+![License: MIT](https://img.shields.io/badge/License-MIT-3DA639?logo=opensourceinitiative&logoColor=white)
+![Repository language](https://img.shields.io/badge/sLanguage-en--US-0F52BA)
 
 This is a curated list of references related to computing (and tech in general), many of which have inspired me and had a great impact on my career as a programmer.
 

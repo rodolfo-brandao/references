@@ -1,9 +1,9 @@
 # Referências
 
+![License: MIT](https://img.shields.io/badge/License-MIT-3DA639?logo=opensourceinitiative&logoColor=white)
 ![Repository language](https://img.shields.io/badge/Language-pt--BR-009C3B)
-[![License: MIT](https://img.shields.io/badge/License-MIT-white.svg)](https://github.com/rodolfo-brandao/references/blob/main/LICENSE)
 
-Esta é uma lista de referências relacionadas à computação (e tecnologia em geral), muitas das quais me inspiraram e tiveram grande impacto na minha carreira como programador.
+Esta é uma lista -- não concluída -- de referências relacionadas à computação (e tecnologia em geral), muitas das quais me inspiraram e tiveram grande impacto na minha carreira como programador.
 
 Todas as seções e suas respectivas referências presentes aqui seguem a ordem estabelecida no [documento principal](README.md); escrito e ordenado alfabeticamente em inglês.
 
