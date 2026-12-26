@@ -1,7 +1,7 @@
 # References
 
 ![License: MIT](https://img.shields.io/badge/License-MIT-3DA639?logo=opensourceinitiative&logoColor=white)
-![Repository language](https://img.shields.io/badge/sLanguage-en--US-0F52BA)
+![Repository language](https://img.shields.io/badge/Language-en--US-0F52BA)
 
 This is a curated list of references related to computing (and tech in general), many of which have inspired me and had a great impact on my career as a programmer.
 
@@ -12,7 +12,7 @@ This list is also available in [pt-BR](README.pt-BR.md) 🇧🇷
 > [!NOTE]
 > _My intention is not to create an [awesome list](https://github.com/sindresorhus/awesome), but simply to have a place to share topics and people I respect and admire. After all, this list isn't about one specific topic, but rather about various references that are **personally** meaningful to me. And that remains the sole purpose._
 >
-> Disclaimer: _Some book links point to Amazon for convenience only. I want to clarify that I have no affiliation with Amazon and receive no compensation from these links._
+> Disclaimer: _Some book links point to Amazon for convenience only. I have no affiliation with Amazon and receive no compensation from these links._
 
 ## Summary
 - [Books](#books)
@@ -36,6 +36,8 @@ This list is also available in [pt-BR](README.pt-BR.md) 🇧🇷
 
 ## People <img src="assets/hot.gif" width="45" />
 - [Adolfo Guimarães](https://github.com/adolfoguimaraes) — Brazilian researcher and an excellent communicator, whom I had the privilege of studying under as a professor during my BS in Computer Science and my postgraduate program in Data Science. His areas of expertise include Machine Learning, NLP and Data Visualization
+
+- [Andrej Karpathy](https://github.com/karpathy) — Now working at Anthropic, he's a founding member of OpenAI and former Director of AI at Tesla, he also coined the term "vibe coding" and produces educational videos on AI. His content was a great help to me during my postgraduate studies in data science.
 
 - [bashbunni](https://github.com/bashbunni) — An open-source enthusiast whose profile I discovered through live streams on [Twitch](https://www.twitch.tv/bashbunni), where she has an amazing community. Since then, I've been following her and admiring her coding skills and positions regarding the industry (especially about data privacy)
 
@@ -68,15 +70,19 @@ This list is also available in [pt-BR](README.pt-BR.md) 🇧🇷
 ### Company Focused
 - [Airbnb Engineering & Data Science](https://airbnb.tech/)
 
-- [Engineering at Meta](https://engineering.fb.com/)
-
 - [Discord Engineering & Developers](https://discord.com/category/engineering)
 
+- [Engineering at Meta](https://engineering.fb.com/)
+
 - [Netflix TechBlog](https://netflixtechblog.com/)
+
+- [Spotify Engineering](https://engineering.atspotify.com/)
 
 - [Uber Blog Engineering](https://www.uber.com/en-US/blog/engineering/)
 
 ### General Purpose
+- [Hacker News](https://news.ycombinator.com/news)
+
 - [TechCrunch](https://techcrunch.com/)
 
 - [The Verge](https://www.theverge.com/)
