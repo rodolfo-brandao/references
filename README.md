@@ -37,7 +37,7 @@ This list is also available in [pt-BR](README.pt-BR.md) 🇧🇷
 ## People <img src="assets/hot.gif" width="45" />
 - [Adolfo Guimarães](https://github.com/adolfoguimaraes) — Brazilian researcher and an excellent communicator, whom I had the privilege of studying under as a professor during my BS in Computer Science and my postgraduate program in Data Science. His areas of expertise include Machine Learning, NLP and Data Visualization
 
-- [Andrej Karpathy](https://github.com/karpathy) — Now working at Anthropic, he's a founding member of OpenAI and former Director of AI at Tesla, he also coined the term "vibe coding" and produces educational videos on AI. His content was a great help to me during my postgraduate studies in data science.
+- [Andrej Karpathy](https://github.com/karpathy) — Now working at Anthropic, he's a founding member of OpenAI and former Director of AI at Tesla, he also coined the term "vibe coding" and produces educational videos on AI. His content was a great help to me during my postgraduate studies in data science
 
 - [bashbunni](https://github.com/bashbunni) — An open-source enthusiast whose profile I discovered through live streams on [Twitch](https://www.twitch.tv/bashbunni), where she has an amazing community. Since then, I've been following her and admiring her coding skills and positions regarding the industry (especially about data privacy)
 
@@ -51,7 +51,7 @@ This list is also available in [pt-BR](README.pt-BR.md) 🇧🇷
 
 - [Oleksii Trekhleb](https://github.com/trekhleb) — Software engineer at Uber, some of his repositories on Python, data structures, and algorithms have greatly helped me improve my knowledge in these areas
 
-- Thiago de Oliveira — Another professor I had the privilege of studying under during my BS, when he mentored me during the writing of my final paper, and later during my postgraduate program. His areas of expertise include Databases and Dig Data, and he also has extensive industry experience
+- Thiago de Oliveira — Another professor I had the privilege of studying under during my BS, when he mentored me during the writing of my final paper, and later during my postgraduate program. His areas of expertise include Databases and Big Data, and he also has extensive industry experience
 
 ## Repositories
 - [coding-interview-university](https://github.com/jwasham/coding-interview-university) — A complete computer science study plan to become a software engineer (author: [@jwasham](https://github.com/jwasham))
@@ -102,8 +102,7 @@ This list is also available in [pt-BR](README.pt-BR.md) 🇧🇷
 
 - [Computerphile](https://www.youtube.com/@Computerphile) — Videos about computers & computer stuff
 
-- [george hotz archive](https://www.youtube.com/@geohotarchive) — Here you will find live streams, live coding from [comma](https://www.youtube.com/commaai) and [georgehotz
-](https://www.twitch.tv/georgehotz)
+- [george hotz archive](https://www.youtube.com/@geohotarchive) — Here you will find live streams, live coding from [comma](https://www.youtube.com/commaai) and [georgehotz](https://www.twitch.tv/georgehotz)
 
 - [MIT OpenCourseWare](https://www.youtube.com/@mitocw) — A free and open online publication of educational material from thousands of MIT courses, covering the entire MIT curriculum, ranging from introductory to the most advanced graduate courses
 
